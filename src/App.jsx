@@ -1,19 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { Navbar } from './components/Navbar';
 import { ScrollProgress } from './components/ScrollProgress';
 import { SectionDivider } from './components/SectionDivider';
 import { Hero } from './sections/Hero';
-import { Introduction } from './sections/Introduction';
+import { FirstMonth } from './sections/FirstMonth';
 import { Memories } from './sections/Memories';
-import { Music } from './sections/Music';
-import { Letter } from './sections/Letter';
-import { Proposal } from './sections/Proposal';
-import { Celebration } from './sections/Celebration';
+import { Surprises } from './sections/Surprises';
+import { Closing } from './sections/Closing';
 import { config } from './data/config';
 
 export default function App() {
-  const [accepted, setAccepted] = useState(false);
-
   useEffect(() => {
     document.title = config.meta.title;
   }, []);
@@ -21,18 +17,16 @@ export default function App() {
   return (
     <>
       <ScrollProgress />
-      <Navbar accepted={accepted} />
+      <Navbar />
       <main>
         <Hero />
-        <Introduction />
+        <FirstMonth />
         <SectionDivider />
         <Memories />
         <SectionDivider />
-        <Music />
+        <Surprises />
         <SectionDivider />
-        <Letter />
-        <Proposal accepted={accepted} onAccept={() => setAccepted(true)} />
-        {accepted && <Celebration accepted />}
+        <Closing />
       </main>
     </>
   );

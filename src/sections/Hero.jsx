@@ -3,51 +3,12 @@ import { ArrowDown, Flower } from 'lucide-react';
 import { config } from '../data/config';
 import { scrollToSection } from '../utils/scroll';
 
-function Botanical({ mirrored = false }) {
-  return (
-    <svg
-      viewBox="0 0 120 260"
-      fill="none"
-      aria-hidden="true"
-      className={`h-48 w-auto text-rose/60 sm:h-64 ${
-        mirrored ? 'scale-x-[-1]' : ''
-      }`}
-    >
-      <path
-        d="M60 258C60 190 58 120 62 8"
-        stroke="currentColor"
-        strokeWidth="1"
-      />
-      <path
-        d="M61 70c-22-4-34-18-36-38 22 2 34 18 36 38Z"
-        stroke="currentColor"
-        strokeWidth="1"
-      />
-      <path
-        d="M61 118c22-4 34-18 36-38-22 2-34 18-36 38Z"
-        stroke="currentColor"
-        strokeWidth="1"
-      />
-      <path
-        d="M61 166c-20-3-32-16-34-35 21 2 32 16 34 35Z"
-        stroke="currentColor"
-        strokeWidth="1"
-      />
-      <path
-        d="M61 208c20-3 32-16 34-35-21 2-32 16-34 35Z"
-        stroke="currentColor"
-        strokeWidth="1"
-      />
-      <circle cx="62" cy="8" r="4" fill="currentColor" fillOpacity="0.5" />
-    </svg>
-  );
-}
-
 export function Hero() {
   const prefersReducedMotion = useReducedMotion();
+  const { hero } = config;
 
   const handleStart = () => {
-    scrollToSection('introduccion');
+    scrollToSection('primer-mes');
   };
 
   const fade = (delay) => ({
@@ -63,56 +24,100 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-[100svh] items-center justify-center overflow-hidden px-6 pb-28 pt-28"
+      className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-ink px-6 pb-28 pt-20 text-cream sm:pt-32"
     >
-      <div className="pointer-events-none absolute bottom-10 left-4 opacity-50 sm:left-10 sm:opacity-70">
-        <Botanical />
-      </div>
-      <div className="pointer-events-none absolute right-4 top-16 opacity-40 sm:right-10 sm:top-24 sm:opacity-60">
-        <Botanical mirrored />
-      </div>
+      <div
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_18%_12%,rgba(199,170,131,0.2),transparent_42%),radial-gradient(circle_at_82%_78%,rgba(216,183,178,0.14),transparent_45%)]"
+        aria-hidden="true"
+      />
+      <div
+        className="grain pointer-events-none absolute inset-0 opacity-[0.08]"
+        aria-hidden="true"
+      />
 
-      <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center text-center">
-        <motion.p
-          {...fade(0.1)}
-          className="flex items-center gap-4 text-[0.62rem] uppercase tracking-widest text-muted"
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-10 lg:grid-cols-[1fr_0.9fr] lg:gap-16">
+        <div className="order-2 text-center lg:order-1 lg:text-left">
+          <motion.p
+            {...fade(0.1)}
+            className="flex items-center justify-center gap-4 text-[0.62rem] uppercase tracking-widest text-cream/50 lg:justify-start"
+          >
+            <span className="h-px w-8 bg-rose" aria-hidden="true" />
+            {hero.eyebrow}
+          </motion.p>
+
+          <motion.p
+            {...fade(0.25)}
+            className="mt-6 text-[0.58rem] uppercase tracking-[0.3em] text-cream/40"
+          >
+            {hero.subtitle}
+          </motion.p>
+
+          <motion.h1
+            {...fade(0.4)}
+            className="mt-4 text-balance font-serif text-6xl font-light leading-[0.95] text-cream sm:text-7xl lg:text-[6.2rem]"
+          >
+            {hero.title}
+          </motion.h1>
+
+          <motion.p
+            {...fade(0.6)}
+            className="mx-auto mt-6 max-w-md text-pretty font-script text-2xl leading-snug text-cream/75 sm:text-3xl lg:mx-0"
+          >
+            {hero.intro}
+          </motion.p>
+
+          <motion.div {...fade(0.8)} className="mt-8">
+            <button type="button" onClick={handleStart} className="btn-light">
+              <Flower className="h-3.5 w-3.5" strokeWidth={1.4} />
+              {hero.cta}
+            </button>
+          </motion.div>
+        </div>
+
+        <motion.figure
+          {...fade(0.3)}
+          className="order-1 mx-auto w-full max-w-[16rem] sm:max-w-sm lg:order-2 lg:max-w-md"
         >
-          <span className="h-px w-8 bg-rose" aria-hidden="true" />
-          {config.hero.eyebrow}
-          <span className="h-px w-8 bg-rose" aria-hidden="true" />
-        </motion.p>
-
-        <motion.h1
-          {...fade(0.25)}
-          className="mt-8 text-balance font-serif text-5xl font-light leading-[1.06] text-ink sm:text-6xl lg:text-[5.5rem]"
-        >
-          {config.hero.title}
-        </motion.h1>
-
-        <motion.p
-          {...fade(0.45)}
-          className="mt-7 font-script text-3xl text-muted sm:text-4xl"
-        >
-          {config.hero.subtitle}
-        </motion.p>
-
-        <motion.div {...fade(0.6)} className="mt-12">
-          <button type="button" onClick={handleStart} className="btn-primary">
-            <Flower className="h-3.5 w-3.5" strokeWidth={1.4} />
-            {config.hero.cta}
-          </button>
-        </motion.div>
+          <div className="relative overflow-hidden border border-cream/15 bg-white/5 p-2 shadow-[0_35px_90px_-45px_rgba(0,0,0,0.9)] sm:p-3">
+            <div className="relative aspect-[4/5] overflow-hidden bg-[#1b1816]">
+              <motion.img
+                src={hero.photo}
+                alt={hero.photoAlt}
+                loading="eager"
+                initial={
+                  prefersReducedMotion
+                    ? false
+                    : { opacity: 0, scale: 1.08, filter: 'blur(16px)' }
+                }
+                animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+                transition={{
+                  duration: prefersReducedMotion ? 0 : 1.7,
+                  delay: prefersReducedMotion ? 0 : 0.35,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+                className="h-full w-full object-cover"
+              />
+              <div
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/50 via-transparent to-transparent"
+                aria-hidden="true"
+              />
+            </div>
+          </div>
+          <figcaption className="mt-4 text-center font-script text-xl text-cream/55 lg:text-left">
+            {hero.photoCaption}
+          </figcaption>
+        </motion.figure>
       </div>
 
       <motion.button
         type="button"
-        onClick={() => scrollToSection('introduccion')}
-        {...fade(0.9)}
-        className="absolute bottom-10 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-muted transition-colors hover:text-ink"
-        aria-label={config.hero.scrollHint}
+        onClick={() => scrollToSection('primer-mes')}
+        {...fade(1)}
+        className="absolute bottom-9 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-cream/45 transition-colors hover:text-cream"
+        aria-label={hero.scrollHint}
       >
         <span className="text-[0.58rem] uppercase tracking-[0.28em]">
-          {config.hero.scrollHint}
+          {hero.scrollHint}
         </span>
         <motion.span
           animate={prefersReducedMotion ? undefined : { y: [0, 6, 0] }}

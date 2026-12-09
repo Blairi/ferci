@@ -1,606 +1,273 @@
-# OUR STORY — Una historia que quiero seguir escribiendo contigo
+# Actualización de sitio web: Celebración de nuestro primer mes
 
-## 1. ROL Y OBJETIVO
+Quiero actualizar mi sitio web romántico existente, originalmente creado para pedirle a mi novia, Fernanda (a quien llamo Fercita), que fuera mi novia.
 
-Actúa como un desarrollador frontend senior, arquitecto de software y diseñador UI/UX especializado en experiencias web interactivas, minimalistas, elegantes y emocionales.
+Ahora quiero transformarlo en una edición especial para celebrar nuestro primer mes de relación.
 
-Quiero desarrollar una página web romántica para preguntarle a una persona especial si quiere ser mi novia.
+## 1. Objetivo principal
 
-No quiero una landing page comercial ni una típica página de San Valentín. Quiero crear una experiencia digital íntima, personal y memorable, que se sienta como una historia que ella va descubriendo mientras hace scroll.
+Evoluciona la página actual sin reconstruirla desde cero.
 
-El concepto central es:
+La página debe conservar su identidad, esencia romántica y estructura técnica, pero ahora debe sentirse como un nuevo capítulo de nuestra historia.
 
-"Una historia que quiero seguir escribiendo contigo."
+El concepto creativo es:
 
-La experiencia debe transmitir cariño, nostalgia, elegancia, sinceridad y romanticismo.
+**«Un mes escribiendo nuestra historia»**
 
-El resultado debe parecer una página diseñada especialmente para una persona, no una plantilla genérica.
+Quiero que la experiencia se sienta cinematográfica, íntima, elegante y profundamente emocional. Debe transmitir amor, ternura, nostalgia y gratitud por este primer mes juntos.
 
-## 2. STACK TECNOLÓGICO
+No quiero una plantilla genérica de aniversario ni una página llena de corazones, emojis o elementos decorativos excesivos. Busco una experiencia visual cuidada, personal y con intención narrativa.
 
-Utiliza:
+## 2. Antes de modificar el código
 
-- React.
-- JavaScript.
-- Tailwind CSS.
-- Framer Motion para animaciones.
-- Lucide React para iconografía.
-- Vite como herramienta de desarrollo.
+Primero inspecciona el proyecto existente:
 
-No utilizar:
-- Backend.
-- Bases de datos.
-- Autenticación externa.
-- APIs innecesarias.
-- Servicios de pago.
+- Identifica su estructura de carpetas y componentes.
+- Revisa el sistema de estilos, tipografías, colores y animaciones.
+- Inspecciona el archivo de configuración y los datos de fotografías.
+- Identifica cómo funciona actualmente la galería y su protección mediante contraseña.
+- Reutiliza los componentes y funcionalidades que ya existen cuando sea posible.
 
-Todo debe funcionar como una aplicación frontend y poder desplegarse como sitio estático.
+No elimines funcionalidades que todavía sean útiles.
 
-Utiliza componentes reutilizables y una arquitectura limpia.
+No cambies innecesariamente las dependencias, el stack tecnológico ni la arquitectura.
 
-## 3. IDENTIDAD VISUAL Y DISEÑO
+Mantén React y Tailwind CSS si son los utilizados por el proyecto. Si ya existe Framer Motion, reutilízalo para las animaciones.
 
-### Concepto
+Antes de implementar, establece un plan breve de los cambios que realizarás.
 
-Minimalismo romántico, editorial y elegante.
+## 3. Nueva experiencia y narrativa
 
-Inspiración:
-- Revistas editoriales de lujo.
-- Diarios personales.
-- Cartas manuscritas.
-- Fotografía analógica.
-- Diseño web minimalista.
-- Álbumes fotográficos contemporáneos.
+La página debe sentirse como una pequeña película dividida en capítulos.
 
-### Paleta de colores
+### SECCIÓN 1: INTRODUCCIÓN CINEMATOGRÁFICA
 
-- Fondo principal: #F8F6F2.
-- Fondo secundario: #F1ECE5.
-- Blanco: #FFFFFF.
-- Negro suave: #252525.
-- Gris secundario: #85817B.
-- Rosa empolvado: #D8B7B2.
-- Beige: #EAE3DA.
+Esta es la parte más importante de la actualización.
 
-### Tipografía
+Al entrar al sitio, quiero que Fercita encuentre una experiencia especial.
 
-Combinar:
-- Una tipografía serif elegante para títulos.
-- Una sans-serif moderna para párrafos.
-- Una tipografía manuscrita discreta para frases especiales.
+La primera pantalla debe presentar una fotografía de nosotros dos como elemento protagonista.
 
-Puedes utilizar Google Fonts, por ejemplo Cormorant Garamond, DM Sans y Caveat.
+Diseña una animación de entrada cinematográfica:
 
-### Principios visuales
+1. Comienza con un fondo oscuro y elegante.
+2. Aparece gradualmente una pequeña frase introductoria.
+3. La fotografía comienza a revelarse mediante una transición de desenfoque a nitidez.
+4. La imagen adquiere protagonismo mediante un movimiento sutil de escala y una transición de luz.
+5. Aparece el título principal:
 
-- Mucho espacio en blanco.
-- Márgenes amplios.
-- Composiciones asimétricas.
-- Fotografías protagonistas.
-- Separadores finos.
-- Textos breves y elegantes.
-- Animaciones lentas y suaves.
-- Jerarquía visual clara.
-- Diseño responsive.
+   «Un mes contigo»
 
-Evitar:
-- Corazones excesivos.
-- Degradados saturados.
-- Colores demasiado brillantes.
-- Sombras exageradas.
-- Animaciones infantiles.
-- Efectos visuales innecesarios.
+6. Debajo aparece una frase:
 
-## 4. ESTRUCTURA GENERAL
+   «Hace un mes comenzó una de las historias más bonitas de mi vida...»
 
-La página debe ser una historia vertical dividida en siete secciones.
+7. Finalmente, aparece un botón que invite a continuar:
 
-Todas las secciones deben estar dentro de una misma página y conectarse mediante scroll suave.
+   «Volver a vivirlo»
 
-Implementar:
-- Navegación fluida.
-- Indicador de progreso de lectura.
-- Animaciones al entrar en viewport.
-- Transiciones sutiles.
-- Diseño adaptado a dispositivos móviles.
+La transición debe ser fluida, elegante y emotiva.
 
-### SECCIÓN 01 — HERO / PORTADA
+Evita que la animación sea demasiado larga o que obligue a esperar demasiado para acceder al contenido.
 
-Crear una portada a pantalla completa.
+La fotografía debe ser configurable desde los archivos de datos del proyecto. Utiliza una imagen existente si corresponde o deja claramente identificado el espacio donde debo colocar nuestra fotografía.
 
-Composición:
-- Fondo crema.
-- Título central.
-- Subtítulo pequeño.
-- Un elemento gráfico discreto, como una flor, una línea o una pequeña fotografía.
-- Indicador de scroll.
+No inventes fotografías ni sustituyas la imagen por una fotografía genérica de una pareja.
 
-Texto principal:
+### SECCIÓN 2: NUESTRO PRIMER MES
 
-"Una historia que quiero seguir escribiendo contigo."
+Quiero una sección que celebre el tiempo que llevamos juntos.
 
-Texto secundario:
+Incluye un contador dinámico que muestre:
 
-"Preparé algo para ti."
+- Días.
+- Horas.
+- Minutos.
+- Segundos.
 
-Botón:
+El contador debe calcularse automáticamente utilizando una fecha y hora de inicio configurables.
 
-"Comenzar a leer"
+No inventes la fecha de aniversario. Déjala como un valor claramente identificado en la configuración para que pueda introducir la fecha y hora reales.
 
-Al pulsar:
-- Desplazarse suavemente a la siguiente sección.
-- Activar la música instrumental si el navegador lo permite.
-- Ejecutar una transición visual elegante.
-
-### SECCIÓN 02 — INTRODUCCIÓN
-
-Título:
-
-"Todo comienza con algo pequeño."
-
-Crear una composición editorial con texto y espacio negativo.
-
-Incluir un texto personalizable que hable sobre lo especial que es esa persona.
-
-El texto debe:
-- Aparecer progresivamente.
-- Tener una tipografía serif.
-- Estar centrado o alineado de forma editorial.
-- Ser fácil de modificar desde un archivo de configuración.
-
-Agregar una pequeña frase destacada.
-
-### SECCIÓN 03 — NUESTROS RECUERDOS
-
-Esta sección contiene fotografías personales de ambos.
-
-Título:
-
-"Pequeños momentos, grandes recuerdos."
-
-Diseño:
-- Galería fotográfica tipo editorial.
-- Fotografías de diferentes tamaños.
-- Distribución asimétrica.
-- Algunas imágenes pueden tener fechas y descripciones.
-- Efecto hover de zoom sutil.
-- Transiciones suaves.
-
-Al seleccionar una fotografía:
-- Abrir un modal o lightbox.
-- Mostrar la imagen ampliada.
-- Mostrar una descripción opcional.
-- Permitir avanzar y retroceder entre fotografías.
-- Permitir cerrar con botón, Escape o clic fuera de la imagen.
-
-#### Protección mediante contraseña
-
-Antes de mostrar la galería, presentar una pantalla de acceso.
-
-Texto:
-
-"Un pequeño secreto..."
-
-Subtítulo:
-
-"Hay algunos recuerdos que quiero guardar especialmente para nosotros."
-
-Campo:
-- Input de contraseña.
-- Botón para revelar u ocultar contraseña.
-- Botón para desbloquear.
-
-Comportamiento:
-- La contraseña debe estar configurada en config.js.
-- Si es incorrecta, mostrar un mensaje elegante.
-- Si es correcta, revelar la galería.
-- Mantener el acceso durante la sesión utilizando sessionStorage.
-- Incluir opción para volver a bloquear la galería.
-
-IMPORTANTE:
-Esta contraseña es una barrera visual, no una protección de seguridad real. No afirmar que protege los archivos de imágenes frente a accesos directos o inspección del código.
-
-No implementar seguridad falsa ni ocultar esta limitación.
-
-### SECCIÓN 04 — NUESTRA BANDA SONORA
-
-Esta sección debe ser una galería visual de las canciones de una playlist especial de Spotify.
-
-Título:
-
-"Hay canciones que me recuerdan a ti."
-
-Subtítulo:
-
-"Cada canción guarda un pequeño recuerdo."
-
-IMPORTANTE:
-NO integrar Spotify Player.
-NO reproducir canciones.
-NO utilizar iframes de Spotify.
-NO implementar controles de reproducción.
-NO requerir autenticación de Spotify.
-
-El propósito es exclusivamente mostrar las portadas de las canciones.
-
-#### Diseño de la galería
-
-- Cuadrícula responsive.
-- Portadas cuadradas con proporción 1:1.
-- Distribución elegante y equilibrada.
-- Fondo crema.
-- Bordes sutiles.
-- Espaciado amplio.
-- Efectos hover discretos.
-- Animaciones de aparición al hacer scroll.
-
-Cada tarjeta debe incluir:
-- Portada del álbum.
-- Nombre de la canción.
-- Nombre del artista.
-
-Al pulsar una tarjeta:
-- Abrir modal elegante.
-- Mostrar la portada en mayor tamaño.
-- Mostrar nombre de canción y artista.
-- Mostrar una pequeña nota personal opcional.
-
-Ejemplos de notas:
-"Esta canción me recuerda a ti."
-"Hay algo en esta melodía que me hace pensar en nosotros."
-
-#### Datos de las canciones
-
-Crear un archivo independiente llamado playlist.js.
-
-Cada elemento debe tener esta estructura:
-
-{
-  id: 1,
-  title: "Nombre de la canción",
-  artist: "Nombre del artista",
-  cover: "/images/playlist/cancion-01.jpg",
-  note: "Una pequeña descripción personal."
-}
-
-Permitir agregar, eliminar y reorganizar canciones fácilmente.
-
-Guardar las portadas localmente en:
-
-public/images/playlist/
-
-No utilizar imágenes aleatorias como portadas definitivas.
-
-Si todavía no hay imágenes disponibles, utilizar placeholders elegantes que indiquen dónde agregar las portadas reales.
-
-### SECCIÓN 05 — LA CARTA
-
-Título:
-
-"Hay algo que quiero decirte."
-
-Crear una carta digital con una composición visual especial.
-
-Diseño:
-- Fondo secundario ligeramente diferente.
-- Tipografía serif elegante.
-- Texto legible.
-- Ancho máximo controlado.
-- Márgenes amplios.
-- Animación progresiva al aparecer.
-
-La carta debe transmitir:
-- Cariño.
-- Sinceridad.
-- Ilusión por construir una relación.
-- Vulnerabilidad.
-- Deseo de compartir momentos juntos.
-
-No utilizar frases genéricas ni exageradamente cursis.
-
-El texto debe ser completamente personalizable desde config.js.
-
-Dejar un espacio para una despedida y una firma.
-
-### SECCIÓN 06 — LA PREGUNTA
-
-Esta es la sección emocionalmente más importante.
-
-Debe sentirse como el momento culminante de toda la experiencia.
-
-Diseño:
-- Pantalla a altura completa.
-- Fondo claro.
-- Mucho espacio negativo.
-- Tipografía protagonista.
-- Animaciones suaves.
-- Ningún elemento que distraiga.
-
-Texto introductorio:
-
-"Después de todos estos momentos, hay algo que quiero preguntarte..."
-
-Pregunta principal:
-
-"¿Quieres ser mi novia?"
-
-Botones:
-
-"Sí, quiero ❤️"
-
-"Quiero pensarlo"
-
-#### Si pulsa "Sí, quiero"
-
-- Mostrar una celebración elegante.
-- Animar pequeños corazones, pétalos o partículas.
-- Ejecutar una transición hacia la sección final.
-- Mostrar un mensaje personalizable.
-
-Mensaje:
-
-"Entonces, este es el comienzo de algo bonito."
-
-Agregar una pequeña frase adicional configurable.
-
-#### Si pulsa "Quiero pensarlo"
-
-Mostrar un mensaje respetuoso:
-
-"No tienes que responder ahora. Lo importante es que sepas lo que siento por ti."
-
-No implementar botones engañosos ni mecanismos que dificulten rechazar la propuesta.
-
-### SECCIÓN 07 — FINAL
-
-Crear una última pantalla emotiva.
-
-Contenido:
-- Una fotografía opcional.
-- Una frase final.
-- Un pequeño elemento gráfico.
-- Una despedida personalizada.
+Visualmente, utiliza una composición editorial minimalista con tipografía elegante y números grandes.
 
 Texto sugerido:
 
-"Gracias por ser parte de esta historia."
+«Un mes puede parecer poquito tiempo, pero qué bonito ha sido cada día contigo».
 
-La sección debe sentirse como el cierre de una carta, no como una página comercial.
+El contador debe actualizarse correctamente y no necesitar recargar la página.
 
-## 5. REPRODUCTOR GLOBAL DE BOLERO INSTRUMENTAL
+### SECCIÓN 3: NUESTROS RECUERDOS
 
-Crear un reproductor de música flotante que permanezca disponible durante todo el recorrido.
+Actualiza la galería de fotografías para convertirla en un álbum visual de nuestro primer mes.
 
-IMPORTANTE:
-Este reproductor es independiente de la galería de Spotify.
+Quiero una presentación cinematográfica con:
 
-Utilizar un archivo MP3 local con un bolero instrumental romántico, sin voz ni letra.
+- Fotografías de diferentes tamaños.
+- Composición asimétrica y elegante.
+- Algunas fotografías tipo Polaroid, sin abusar de ese recurso.
+- Fechas y descripciones opcionales.
+- Efectos de aparición al desplazarse.
+- Transiciones suaves entre fotografías.
+- Un lightbox para visualizar cada fotografía en grande.
 
-Ubicación:
-- Esquina inferior derecha.
-- Discreto.
-- Responsive.
-- Sin cubrir botones ni contenido.
+Algunas fotografías pueden ocupar toda la pantalla o tener un tratamiento visual especial.
 
-Características:
-- Reproducir y pausar.
-- Volumen configurable.
-- Reproducción en bucle.
-- Indicador visual del estado.
-- Icono de disco de vinilo que gira lentamente mientras suena.
-- Animación suave.
-- Estado compartido entre todas las secciones.
+Incluye pequeños textos opcionales como:
 
-Utilizar el elemento HTML Audio.
+«Un momento que quisiera repetir».
 
-Ruta del archivo:
+«De esos días que quisiera guardar para siempre».
 
-public/audio/bolero-instrumental.mp3
+«Mi parte favorita siempre será estar contigo».
 
-El audio debe comenzar después de una interacción explícita del usuario, por ejemplo al pulsar "Comenzar a leer".
+No inventes recuerdos concretos ni fechas. Los textos, fotografías y fechas deben ser editables desde los archivos de datos del proyecto.
 
-No intentar forzar autoplay con sonido.
+IMPORTANTE: conserva el sistema de contraseña que ya utiliza la galería. No elimines ni debilites su funcionamiento actual. Mantén la misma contraseña y la lógica existente, salvo que sea indispensable modificar algo.
 
-Si no existe el archivo de audio, mostrar el reproductor deshabilitado de manera elegante, sin errores.
+### SECCIÓN 4: PEQUEÑAS SORPRESAS INTERACTIVAS
 
-No incluir música protegida por derechos de autor sin autorización.
+Crea una sección titulada:
 
-## 6. NAVEGACIÓN Y EXPERIENCIA
+«Hay cositas que quiero que sepas...»
 
-La navegación debe ser intuitiva.
+Esta sección debe permitir descubrir pequeños mensajes mediante interacciones.
 
-Implementar:
-- Scroll suave.
-- Barra de progreso de lectura.
-- Indicador de sección actual.
-- Navegación discreta.
-- Transiciones al cambiar de sección.
-- Adaptación para móvil.
+Quiero incluir entre cuatro y seis elementos interactivos, como sobres, tarjetas o pequeños recuerdos.
 
-La experiencia debe poder recorrerse completamente sin necesidad de utilizar el menú.
+Cada elemento debe revelar un mensaje al pulsarlo.
 
-## 7. ANIMACIONES
+Ideas de contenido:
 
-Utilizar Framer Motion.
+- «Una cosa que me encanta de ti».
+- «Un momento que quisiera repetir».
+- «Algo que todavía quiero hacer contigo».
+- «Una pequeña razón por la que me haces feliz».
+- «Algo que quiero que nunca olvides».
 
-Implementar:
-- Fade in.
-- Slide up.
-- Reveal de textos.
-- Animaciones de fotografías.
-- Transiciones entre secciones.
-- Apertura de modales.
-- Animación del vinilo.
-- Celebración final.
+Cada interacción debe tener una animación propia y delicada: abrir un sobre, revelar una nota, desplegar una tarjeta o aparecer un pequeño mensaje.
 
-Las animaciones deben ser sutiles y no afectar el rendimiento.
+Los mensajes deben almacenarse en un archivo de configuración o datos para que pueda modificarlos fácilmente.
 
-Respetar prefers-reduced-motion.
+Puedes utilizar textos de ejemplo relacionados con el cariño, la complicidad, los abrazos y las ganas de seguir compartiendo momentos juntos, pero evita inventar acontecimientos específicos de nuestra relación.
 
-## 8. RESPONSIVE DESIGN
+Quiero que esta sección genere una sensación de descubrimiento y ternura.
 
-Prioridad absoluta a la experiencia móvil.
+### SECCIÓN 5: CIERRE EMOCIONAL
 
-En móviles:
-- Títulos bien escalados.
-- Galerías adaptadas a una o dos columnas.
-- Botones grandes y accesibles.
-- Fotografías sin deformaciones.
-- Modales adaptados a pantalla.
-- Reproductor de música compacto.
-- Sin scroll horizontal.
+Crea un cierre que transmita que este primer mes es solamente el comienzo.
 
-En desktop:
-- Aprovechar el espacio horizontal.
-- Mantener composiciones editoriales.
-- Utilizar fotografías grandes.
-- Mantener una jerarquía visual elegante.
+Utiliza una fotografía, una composición tipográfica o un fondo cinematográfico.
 
-## 9. ARQUITECTURA DEL PROYECTO
+Texto principal sugerido:
 
-Organizar el proyecto de esta manera:
+«Si este fue solamente nuestro primer mes, no puedo imaginar lo bonito que será todo lo que todavía nos falta vivir».
 
-src/
-  components/
-    Navbar.jsx
-    MusicPlayer.jsx
-    ScrollProgress.jsx
-    SectionDivider.jsx
-    PasswordGate.jsx
-    PhotoGallery.jsx
-    PhotoLightbox.jsx
-    SongCard.jsx
-    SongModal.jsx
-    AnimatedSection.jsx
+Texto complementario:
 
-  sections/
-    Hero.jsx
-    Introduction.jsx
-    Memories.jsx
-    Music.jsx
-    Letter.jsx
-    Proposal.jsx
-    Celebration.jsx
+«Gracias por este primer capítulo, mi Fercita. Quiero seguir escribiendo muchos más contigo».
 
-  data/
-    config.js
-    memories.js
-    playlist.js
+Cierra con una firma sencilla:
 
-  hooks/
-    useAudio.js
-    useScrollProgress.js
+«Con muchísimo cariño, para ti».
 
-  App.jsx
-  main.jsx
-  index.css
+No vuelvas a incluir la pregunta de si quiere ser mi novia. Esa pregunta ya forma parte de la historia original. Esta nueva versión debe celebrar que ya estamos juntos.
 
-public/
-  images/
-    memories/
-    playlist/
-  audio/
-    bolero-instrumental.mp3
+## 4. Dirección de arte y diseño visual
 
-## 10. PERSONALIZACIÓN
+Quiero una estética cinematográfica y editorial.
 
-Crear config.js para centralizar los contenidos.
+Mantén la identidad elegante de la página original, pero incorpora una atmósfera más cálida, íntima y nostálgica.
 
-Debe permitir modificar:
-- Nombre o apodo de la persona.
-- Textos de todas las secciones.
-- Carta personal.
-- Contraseña de demostración.
-- Mensaje final.
-- Firma.
-- Configuración del reproductor.
+Paleta sugerida:
 
-Crear memories.js para almacenar:
-- Imagen.
-- Fecha.
-- Descripción.
-- Texto alternativo.
+- Crema: #F8F6F2
+- Beige: #F1ECE5
+- Blanco cálido: #FFFFFF
+- Marrón oscuro: #3A302B
+- Negro suave: #252525
+- Gris cálido: #85817B
+- Dorado tenue: #C7AA83
 
-Crear playlist.js para almacenar:
-- Nombre de la canción.
-- Artista.
-- Portada.
-- Nota personal.
+Características visuales:
 
-No escribir los contenidos directamente en los componentes.
+- Tipografía serif elegante para encabezados.
+- Sans-serif limpia y discreta para párrafos.
+- Espacios amplios y composiciones equilibradas.
+- Fotografías protagonistas.
+- Grano de película muy sutil.
+- Desenfoques y transiciones de luz discretas.
+- Sombras suaves.
+- Bordes mínimos y radios elegantes.
+- Diseño responsive para móviles y escritorio.
 
-## 11. CALIDAD DEL CÓDIGO
+Evita saturar la interfaz con elementos decorativos.
 
-- Código limpio y mantenible.
-- Componentes independientes.
-- Buenas prácticas de React.
-- Evitar componentes excesivamente grandes.
-- No duplicar código.
-- Manejo correcto de estados.
-- Manejo de errores del reproductor.
-- Lazy loading de fotografías.
-- Optimización de imágenes.
-- Accesibilidad mediante etiquetas semánticas.
-- Navegación por teclado.
-- Estados de carga y error cuando sean necesarios.
+## 5. Animaciones y experiencia de usuario
 
-## 12. ENTREGABLES
+Las animaciones deben ser parte de la narrativa.
 
-Quiero que desarrolles el proyecto completo y funcional.
+Implementa cuando corresponda:
 
-Entregar:
+- Revelación progresiva de fotografías.
+- Fade-in y fade-out.
+- Transiciones de desenfoque a nitidez.
+- Escalado muy sutil de imágenes.
+- Parallax moderado.
+- Animaciones al entrar en cada sección.
+- Revelación de mensajes interactivos.
+- Transiciones suaves entre capítulos.
 
-1. Proyecto React.
-2. Todos los componentes.
-3. Todas las secciones.
-4. Diseño responsive.
-5. Animaciones.
-6. Galería fotográfica.
-7. Acceso visual mediante contraseña.
-8. Galería de portadas musicales.
-9. Reproductor global de bolero instrumental.
-10. Carta personalizable.
-11. Pregunta final interactiva.
-12. Pantalla de celebración.
-13. README con instrucciones de instalación, ejecución, personalización y despliegue.
+No uses animaciones exageradas ni efectos que dificulten leer el contenido.
 
-No inventar fotografías personales ni portadas musicales reales.
+Respeta la preferencia del sistema `prefers-reduced-motion`.
 
-Utilizar placeholders visuales hasta que se proporcionen los archivos definitivos.
+Optimiza el rendimiento: evita animar propiedades costosas innecesariamente y utiliza lazy loading para las fotografías que no estén en la primera pantalla.
 
-## 13. ORDEN DE IMPLEMENTACIÓN
+## 6. Arquitectura y personalización
 
-Trabaja en este orden:
+Mantén la arquitectura existente y evita crear archivos innecesarios.
 
-FASE 1:
-Configurar Vite, React, Tailwind CSS y dependencias.
+Organiza los nuevos contenidos de forma que pueda personalizar fácilmente:
 
-FASE 2:
-Crear la identidad visual, tipografías, colores y componentes compartidos.
+- Fotografía principal.
+- Fecha y hora de inicio de la relación.
+- Fotografías del primer mes.
+- Fechas y descripciones.
+- Mensajes interactivos.
+- Textos de cada sección.
 
-FASE 3:
-Implementar las siete secciones y la navegación por scroll.
+Si el proyecto ya tiene un archivo `config.js`, amplíalo en lugar de crear otro sistema de configuración paralelo.
 
-FASE 4:
-Implementar galería fotográfica y pantalla de contraseña.
+Los datos deben estar separados de los componentes visuales siempre que la arquitectura existente lo permita.
 
-FASE 5:
-Implementar la galería de portadas musicales.
+No hardcodees información personal dentro de múltiples componentes.
 
-FASE 6:
-Implementar el reproductor de bolero instrumental.
+## 7. Restricciones importantes
 
-FASE 7:
-Implementar la carta, pregunta y celebración final.
+- No reconstruyas el proyecto desde cero.
+- No elimines funcionalidades existentes que no estén relacionadas con la actualización.
+- No cambies tecnologías sin una razón técnica.
+- No inventes fotografías, fechas, conversaciones ni recuerdos.
+- No introduzcas servicios externos, bases de datos o backend si no son necesarios.
+- No añadas reproductores de Spotify ni integraciones innecesarias.
+- No conviertas la experiencia en una página genérica de aniversario.
+- No agregues música nueva automáticamente ni modifiques el reproductor existente sin necesidad.
+- No expongas información privada.
+- Mantén el funcionamiento correcto en dispositivos móviles.
 
-FASE 8:
-Optimizar responsive, accesibilidad, animaciones y rendimiento.
+## 8. Resultado esperado
 
-FASE 9:
-Verificar que todo funcione y documentar el proyecto.
+Quiero que el resultado sea una experiencia web romántica que se sienta como un pequeño cortometraje sobre nuestro primer mes juntos.
 
-No te limites a mostrar una propuesta visual o un prototipo estático. Quiero código funcional.
+Al abrirla, Fercita debe encontrarse con una fotografía nuestra y una entrada especial.
 
-Antes de finalizar, comprueba que no existan errores de compilación, rutas rotas ni componentes sin implementar.
+Al recorrerla, debe poder recordar momentos, descubrir mensajes y apreciar el tiempo que llevamos juntos.
 
-El resultado debe ser una experiencia romántica, minimalista, elegante y profundamente personal.
+Al terminar, debe quedarse con una sensación de ternura, gratitud y emoción por todo lo que todavía nos falta vivir.
+
+La página debe transmitir algo muy sencillo:
+
+**«No solamente estoy celebrando que llevamos un mes juntos. Estoy celebrando que ese mes lo viví contigo».**
+
+Implementa los cambios directamente sobre el proyecto existente, verifica que todo funcione correctamente y entrega un resumen de los archivos modificados y de los datos que debo personalizar para completar la experiencia.

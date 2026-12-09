@@ -106,6 +106,19 @@ export function PhotoLightbox({ memories, index, onClose, onChange }) {
           />
         </motion.figure>
 
+        {(current.date || current.description) && (
+          <div className="mt-5 max-w-md px-4 text-center">
+            {current.date && (
+              <p className="font-script text-2xl text-cream">{current.date}</p>
+            )}
+            {current.description && (
+              <p className="mt-1 font-serif text-sm italic text-cream/60">
+                {current.description}
+              </p>
+            )}
+          </div>
+        )}
+
         <div className="mt-6 flex items-center gap-5">
           <button
             type="button"

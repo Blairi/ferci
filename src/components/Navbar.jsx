@@ -5,19 +5,14 @@ import { config } from '../data/config';
 import { useActiveSection } from '../hooks/useActiveSection';
 import { scrollToSection } from '../utils/scroll';
 
-export function Navbar({ accepted }) {
+export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const links = useMemo(
-    () =>
-      config.nav.links.filter(
-        (link) => link.id !== 'final' || accepted
-      ),
-    [accepted]
-  );
+  const links = config.nav.links;
   const ids = useMemo(() => links.map((link) => link.id), [links]);
   const activeId = useActiveSection(ids);
+  const onDark = !scrolled && !menuOpen;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -61,7 +56,9 @@ export function Navbar({ accepted }) {
           <button
             type="button"
             onClick={() => goTo('inicio')}
-            className="font-serif text-lg italic tracking-wide text-ink sm:text-xl"
+            className={`font-serif text-lg italic tracking-wide transition-colors duration-500 sm:text-xl ${
+              onDark ? 'text-cream' : 'text-ink'
+            }`}
           >
             {config.nav.brand}
           </button>
@@ -77,14 +74,22 @@ export function Navbar({ accepted }) {
                       onClick={() => goTo(link.id)}
                       aria-current={active ? 'true' : undefined}
                       className={`relative py-1 text-[0.62rem] uppercase tracking-[0.24em] transition-colors duration-300 ${
-                        active ? 'text-ink' : 'text-muted hover:text-ink'
+                        active
+                          ? onDark
+                            ? 'text-cream'
+                            : 'text-ink'
+                          : onDark
+                            ? 'text-cream/55 hover:text-cream'
+                            : 'text-muted hover:text-ink'
                       }`}
                     >
                       {link.label}
                       {active && (
                         <motion.span
                           layoutId="nav-active"
-                          className="absolute inset-x-0 -bottom-0.5 h-px bg-ink"
+                          className={`absolute inset-x-0 -bottom-0.5 h-px ${
+                            onDark ? 'bg-cream' : 'bg-ink'
+                          }`}
                         />
                       )}
                     </button>
@@ -97,7 +102,11 @@ export function Navbar({ accepted }) {
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
-            className="flex h-10 w-10 items-center justify-center rounded-full text-ink transition-colors hover:bg-beige/60 lg:hidden"
+            className={`flex h-10 w-10 items-center justify-center rounded-full transition-colors lg:hidden ${
+              onDark
+                ? 'text-cream hover:bg-cream/10'
+                : 'text-ink hover:bg-beige/60'
+            }`}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}

@@ -23,6 +23,12 @@ export function Memories() {
             <PhotoGallery memories={memories} />
           </PasswordGate>
         </div>
+
+        <div className="mx-auto mt-16 max-w-2xl border-t border-beige pt-10 text-center">
+          <p className="text-balance font-script text-2xl leading-snug text-rose sm:text-[1.7rem]">
+            “{config.memories.note}”
+          </p>
+        </div>
       </div>
     </AnimatedSection>
   );
